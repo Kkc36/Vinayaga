@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinayaga Enterprises - Premium Medical Startup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <nav class="fixed w-full bg-white/95 backdrop-blur-md shadow-sm z-50 py-4 border-b border-slate-100">
+        <div class="container mx-auto flex justify-between items-center px-6">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-staff-snake text-3xl text-blue-600"></i>
+                <h1 class="text-2xl font-bold text-slate-900">
+                    Vinayaga <span class="text-blue-600">Enterprises</span>
+                </h1>
+            </div>
+            <ul class="hidden md:flex space-x-8 text-sm font-semibold uppercase tracking-wider text-slate-500">
+                <li><a href="#hero" class="hover:text-blue-600 transition">Home</a></li>
+                <li><a href="#showcase" class="hover:text-blue-600 transition">Products</a></li>
+                <li><a href="#contact" class="px-5 py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition shadow-md">Order Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero" class="relative bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white pt-48 pb-32 px-6 overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/medical-icons.png')]"></div>
+        <div class="container mx-auto text-center relative z-10">
+            <span class="inline-block py-1 px-4 rounded-full bg-green-500 text-white text-xs font-bold mb-6 tracking-widest uppercase animate-pulse">
+                🚀 Grand Opening | Factory Direct
+            </span>
+            <h2 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                Advanced <span class="text-blue-400">Surgical Care</span>
+            </h2>
+            <p class="text-lg md:text-xl mb-12 text-slate-300 max-w-2xl mx-auto font-light">
+                Premium quality surgical bandages directly from our new manufacturing unit in Hosur.
+            </p>
+            <button onclick="scrollToForm()" class="px-8 py-4 rounded-full bg-white text-blue-900 font-bold hover:bg-slate-100 transition shadow-lg transform hover:-translate-y-1">
+                Start Ordering
+            </button>
+        </div>
+    </header>
+
+    <section id="showcase" class="py-24 bg-slate-50 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Our Products</h3>
+                <p class="text-slate-500">Select a product to auto-fill the order form.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-xl font-bold mb-2 text-slate-800">Cotton Bandage</h4>
+                        <p class="text-slate-500 text-sm mb-6">Soft cotton, high absorption.</p>
+                        <button onclick="selectProduct('Cotton Bandage')" class="w-full block text-center py-2 bg-blue-50 text-blue-700 font-bold rounded-lg hover:bg-blue-600 hover:text-white transition cursor-pointer">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-xl font-bold mb-2 text-slate-800">Crepe Bandage</h4>
+                        <p class="text-slate-500 text-sm mb-6">Elastic support for joints.</p>
+                         <button onclick="selectProduct('Crepe Bandage')" class="w-full block text-center py-2 bg-blue-50 text-blue-700 font-bold rounded-lg hover:bg-blue-600 hover:text-white transition cursor-pointer">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://plus.unsplash.com/premium_photo-1673984588884-31149815040f?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-xl font-bold mb-2 text-slate-800">Gauze Roll</h4>
+                        <p class="text-slate-500 text-sm mb-6">Sterile packing for wounds.</p>
+                         <button onclick="selectProduct('Gauze Roll')" class="w-full block text-center py-2 bg-blue-50 text-blue-700 font-bold rounded-lg hover:bg-blue-600 hover:text-white transition cursor-pointer">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-900 relative">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-5xl mx-auto bg-white rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+                
+                <div class="bg-blue-600 p-10 text-white md:w-1/3 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Contact Details</h3>
+                        <p class="text-blue-100 text-sm mb-8">Enter your full details for shipping.</p>
+                        <div class="space-y-4 text-sm">
+                            <div class="flex items-center gap-3"><i class="fa-solid fa-phone"></i><span>+91 98765 43210</span></div>
+                            <div class="flex items-center gap-3"><i class="fa-solid fa-location-dot"></i><span>Hosur, TN</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-10 md:w-2/3">
+                    <form id="bandageOrderForm" onsubmit="sendOrder(event)" class="space-y-4">
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-bold text-slate-500 uppercase">Name</label>
+                                <input type="text" id="name" class="w-full p-3 border-b-2 border-slate-200 focus:border-blue-600 outline-none bg-transparent" placeholder="Your Name" required>
+                            </div>
+                            <div>
+                                <label class="text-xs font-bold text-slate-500 uppercase">Mobile</label>
+                                <input type="tel" id="phone" class="w-full p-3 border-b-2 border-slate-200 focus:border-blue-600 outline-none bg-transparent" placeholder="+91..." required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="text-xs font-bold text-slate-500 uppercase">Email Address</label>
+                            <input type="email" id="email" class="w-full p-3 border-b-2 border-slate-200 focus:border-blue-600 outline-none bg-transparent" placeholder="example@gmail.com" required>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-bold text-slate-500 uppercase">Selected Product</label>
+                                <select id="product" class="w-full p-3 border-b-2 border-slate-200 focus:border-blue-600 outline-none bg-transparent font-bold text-blue-900">
+                                    <option value="" disabled selected>-- Select Product --</option>
+                                    <option value="Cotton Bandage">Cotton Bandage</option>
+                                    <option value="Crepe Bandage">Crepe Bandage</option>
+                                    <option value="Gauze Roll">Gauze Roll</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-xs font-bold text-slate-500 uppercase">Quantity (Boxes)</label>
+                                <input type="number" id="quantity" class="w-full p-3 border-b-2 border-slate-200 focus:border-blue-600 outline-none bg-transparent" placeholder="e.g. 50" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="text-xs font-bold text-slate-500 uppercase">Shipping Address</label>
+                            <textarea id="address" rows="2" class="w-full p-3 border-b-2 border-slate-200 focus:border-blue-600 outline-none bg-transparent" placeholder="Street, Area, City, Pincode" required></textarea>
+                        </div>
+
+                        <div>
+                            <label class="text-xs font-bold text-slate-500 uppercase">Message (Optional)</label>
+                            <textarea id="message" rows="1" class="w-full p-3 border-b-2 border-slate-200 focus:border-blue-600 outline-none bg-transparent" placeholder="Any specific requirements?"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-slate-900 text-white font-bold py-4 rounded-xl hover:bg-slate-800 transition shadow-lg mt-4">
+                            Confirm Order
+                        </button>
+                        <p id="statusMsg" class="text-center text-xs font-bold mt-2"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-500 py-8 text-center border-t border-slate-900">
+        <p class="text-sm">&copy; 2025 Vinayaga Enterprises.</p>
+    </footer>
+    <a href="https://wa.me/919876543210" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition z-50">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script>
+        // ✨ This function Auto-Selects the product and scrolls to form
+        function selectProduct(productName) {
+            // 1. Scroll to the form smoothly
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            
+            // 2. Set the dropdown value automatically
+            const productDropdown = document.getElementById('product');
+            productDropdown.value = productName;
+
+            // 3. Highlight the field to show user it's selected
+            productDropdown.focus();
+        }
+
+        function scrollToForm() {
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        async function sendOrder(event) {
+            event.preventDefault(); 
+            const statusMsg = document.getElementById('statusMsg');
+            const btn = document.querySelector('button[type="submit"]');
+            
+            statusMsg.innerText = "Processing...";
+            statusMsg.className = "text-center text-xs font-bold mt-2 text-blue-600";
+            btn.disabled = true;
+            btn.innerText = "Sending...";
+
+            // Collecting ALL Data (New Fields Added)
+            const orderData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,       // New
+                product: document.getElementById('product').value,
+                quantity: document.getElementById('quantity').value,
+                address: document.getElementById('address').value,   // New
+                message: document.getElementById('message').value,   // New
+                date: new Date().toISOString()
+            };
+
+            // ⚠️⚠️ PASTE YOUR N8N PRODUCTION URL HERE ⚠️⚠️
+            const n8nUrl = 'https://vinayagatex.app.n8n.cloud/webhook/817fb27c-1e43-4089-b5fd-3c6077cc9f67'; 
+
+            try {
+                const response = await fetch(n8nUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(orderData)
+                });
+
+                if (response.ok) {
+                    statusMsg.innerText = "✅ Order Placed! We will ship soon.";
+                    statusMsg.className = "text-center text-xs font-bold mt-2 text-green-600";
+                    document.getElementById('bandageOrderForm').reset();
+                } else {
+                    throw new Error("Error");
+                }
+            } catch (error) {
+                statusMsg.innerText = "Failed. Try again.";
+                statusMsg.className = "text-center text-xs font-bold mt-2 text-red-500";
+            } finally {
+                btn.disabled = false;
+                btn.innerText = "Confirm Order";
+            }
+        }
+    </script>
+</body>
+</html>
